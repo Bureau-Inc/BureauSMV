@@ -913,23 +913,6 @@
         ]
       },
       {
-        "kind": "Import",
-        "name": "Network",
-        "printedName": "Network",
-        "declKind": "Import",
-        "moduleName": "BureauSMV"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "BureauSMV",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
         "kind": "TypeDecl",
         "name": "BureauErrorMessages",
         "printedName": "BureauErrorMessages",
@@ -5147,7 +5130,7 @@
       "kind": "StringLiteral",
       "offset": 232,
       "length": 7,
-      "value": "\"1.4.0\""
+      "value": "\"1.5.0\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/Utility.swift",
@@ -5257,63 +5240,56 @@
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 559,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
-      "kind": "BooleanLiteral",
-      "offset": 873,
+      "offset": 901,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 935,
+      "offset": 963,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1207,
+      "offset": 1235,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1258,
+      "offset": 1286,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1300,
+      "offset": 1328,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 7125,
+      "offset": 10466,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 15830,
+      "offset": 17074,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/ConnectionManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 16756,
+      "offset": 18000,
       "length": 1,
       "value": "1"
     },
@@ -5341,37 +5317,23 @@
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/BureauAuth.swift",
       "kind": "Array",
-      "offset": 9091,
+      "offset": 9388,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/BureauAuth.swift",
       "kind": "Array",
-      "offset": 10671,
+      "offset": 10967,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/BureauAuth.swift",
       "kind": "BooleanLiteral",
-      "offset": 23368,
+      "offset": 22556,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/IPv6PrioritizedDNS.swift",
-      "kind": "StringLiteral",
-      "offset": 289,
-      "length": 38,
-      "value": "\"com.keyvalue.bureau.ipv6dns.cellular\""
-    },
-    {
-      "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/IPv6PrioritizedDNS.swift",
-      "kind": "FloatLiteral",
-      "offset": 412,
-      "length": 3,
-      "value": "0.5"
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/Constants.swift",
@@ -6034,427 +5996,455 @@
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 749,
+      "offset": 756,
+      "length": 20,
+      "value": "\"connection_waiting\""
+    },
+    {
+      "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 799,
       "length": 13,
       "value": "\"auth_result\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 783,
+      "offset": 833,
       "length": 11,
       "value": "\"sdk_error\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 822,
+      "offset": 872,
       "length": 19,
       "value": "\"sdk_callback_sent\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 926,
+      "offset": 976,
       "length": 13,
       "value": "\"sdk_version\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 978,
+      "offset": 1028,
       "length": 11,
       "value": "\"client_id\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1011,
+      "offset": 1061,
       "length": 12,
       "value": "\"os_version\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1066,
+      "offset": 1116,
       "length": 12,
       "value": "\"user_agent\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1104,
+      "offset": 1154,
       "length": 16,
       "value": "\"correlation_id\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1151,
+      "offset": 1201,
       "length": 21,
       "value": "\"cellular_technology\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1206,
+      "offset": 1256,
       "length": 25,
       "value": "\"data_service_identifier\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1258,
+      "offset": 1308,
       "length": 17,
       "value": "\"timeout_seconds\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1303,
+      "offset": 1353,
       "length": 19,
       "value": "\"has_mobile_number\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1356,
+      "offset": 1406,
       "length": 25,
       "value": "\"cellular_services_count\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1407,
+      "offset": 1457,
       "length": 16,
       "value": "\"wifi_available\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1453,
+      "offset": 1503,
       "length": 20,
       "value": "\"cellular_available\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1496,
+      "offset": 1546,
       "length": 13,
       "value": "\"auth_status\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1537,
+      "offset": 1587,
       "length": 19,
       "value": "\"total_duration_ms\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1597,
+      "offset": 1647,
       "length": 13,
       "value": "\"status_code\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1633,
+      "offset": 1683,
       "length": 13,
       "value": "\"duration_ms\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1682,
+      "offset": 1732,
       "length": 27,
       "value": "\"establishment_duration_ms\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1735,
+      "offset": 1785,
       "length": 17,
       "value": "\"dns_duration_ms\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1783,
+      "offset": 1833,
       "length": 22,
       "value": "\"dns_resolution_count\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1831,
+      "offset": 1881,
       "length": 17,
       "value": "\"tcp_duration_ms\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1874,
+      "offset": 1924,
       "length": 17,
       "value": "\"tls_duration_ms\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1914,
+      "offset": 1964,
       "length": 13,
       "value": "\"tls_version\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1957,
+      "offset": 2007,
       "length": 21,
       "value": "\"has_location_header\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2000,
+      "offset": 2050,
       "length": 12,
       "value": "\"dns_result\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2034,
+      "offset": 2084,
       "length": 12,
       "value": "\"used_proxy\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2074,
+      "offset": 2124,
       "length": 18,
       "value": "\"proxy_configured\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2118,
+      "offset": 2168,
       "length": 16,
       "value": "\"proxy_endpoint\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2158,
+      "offset": 2208,
       "length": 14,
       "value": "\"dns_protocol\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2194,
+      "offset": 2244,
       "length": 12,
       "value": "\"dns_source\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2249,
+      "offset": 2299,
       "length": 19,
       "value": "\"api_response_code\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2298,
+      "offset": 2348,
       "length": 20,
       "value": "\"integration_method\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2344,
+      "offset": 2394,
       "length": 16,
       "value": "\"route_selected\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2386,
+      "offset": 2436,
       "length": 16,
       "value": "\"redirect_count\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2426,
+      "offset": 2476,
       "length": 14,
       "value": "\"network_type\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2464,
+      "offset": 2514,
       "length": 14,
       "value": "\"early_return\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2500,
+      "offset": 2550,
       "length": 12,
       "value": "\"error_type\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2537,
+      "offset": 2587,
       "length": 15,
       "value": "\"response_body\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2577,
+      "offset": 2627,
       "length": 15,
       "value": "\"observed_pins\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2617,
+      "offset": 2667,
       "length": 15,
       "value": "\"failure_point\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2725,
+      "offset": 2706,
+      "length": 14,
+      "value": "\"error_domain\""
+    },
+    {
+      "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 2742,
+      "length": 12,
+      "value": "\"error_code\""
+    },
+    {
+      "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 2782,
+      "length": 18,
+      "value": "\"connection_state\""
+    },
+    {
+      "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 2893,
       "length": 15,
       "value": "\"NO_CONNECTION\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2757,
+      "offset": 2925,
       "length": 6,
       "value": "\"WIFI\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2780,
+      "offset": 2948,
       "length": 6,
       "value": "\"DATA\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2807,
+      "offset": 2975,
       "length": 11,
       "value": "\"WIFI_DATA\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3011,
+      "offset": 3179,
       "length": 17,
       "value": "\"sync_deprecated\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3086,
+      "offset": 3254,
       "length": 15,
       "value": "\"objc_callback\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3129,
+      "offset": 3297,
       "length": 19,
       "value": "\"objc_psp_callback\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3215,
+      "offset": 3383,
       "length": 20,
       "value": "\"encryption_failure\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3263,
+      "offset": 3431,
       "length": 19,
       "value": "\"url_build_failure\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3305,
+      "offset": 3473,
       "length": 13,
       "value": "\"invalid_url\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3347,
+      "offset": 3515,
       "length": 20,
       "value": "\"too_many_redirects\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3399,
+      "offset": 3567,
       "length": 23,
       "value": "\"request_build_failure\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3460,
+      "offset": 3628,
       "length": 29,
       "value": "\"connection_creation_failure\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3513,
+      "offset": 3681,
       "length": 14,
       "value": "\"send_failure\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3558,
+      "offset": 3726,
       "length": 22,
       "value": "\"invalid_redirect_url\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3614,
+      "offset": 3782,
       "length": 25,
       "value": "\"certificate_pin_failure\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3734,
+      "offset": 3999,
       "length": 21,
       "value": "\"skipped_wifi_active\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3783,
+      "offset": 4048,
       "length": 19,
       "value": "\"skipped_hop_limit\""
     },
     {
       "filePath": "\/Users\/lalit.kumar\/Documents\/IOS-SDK\/iOS SDK project\/BureauAuthentication\/Utils\/AuthEvent.swift",
       "kind": "StringLiteral",
-      "offset": 4037,
+      "offset": 4315,
       "length": 15,
       "value": "\"expired_cache\""
     },

@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		plSvU58k+MS/fzTai7iIgva3wAU=
+		U0Rar+uK/MAL5HmE4EX9lVIRcG4=
 		</data>
 		<key>Modules/BureauSMV.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		sbthx+o5HWyBZtFYcOTwkWs6VhU=
+		o60UoTL2N9LJzWolIlSC65MyJ4w=
 		</data>
 		<key>Modules/BureauSMV.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/BureauSMV.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wOdyt2/P1EU8hikEQuT+YzEgzr4=
+		Ql9gp64aMMj9htf0wgt7pU8kQCE=
 		</data>
 		<key>Modules/BureauSMV.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		sbthx+o5HWyBZtFYcOTwkWs6VhU=
+		o60UoTL2N9LJzWolIlSC65MyJ4w=
 		</data>
 		<key>Modules/BureauSMV.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/BureauSMV.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		YjHdyu6Vb24aNppaXVNo1wy8muk=
+		w3uLnSwLfuIyEzwLxlDDE2ckQyc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -85,7 +85,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KvVTZiZsMm0gaZ+LAulsh8B639VhaGXqzBEBDKmqSEk=
+			xETttLuxZT+FKsQykEUUDIN422DOxnca7sftCMWmDos=
 			</data>
 		</dict>
 		<key>Modules/BureauSMV.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -113,14 +113,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bfKhmnWXhbK6lRbRcG/0chuhtZJI7npjCwWkprLSu2M=
+			VhDK+eMeLGFLtX/27Z7WNAkDOAcvpmTH+nfYIlaPOQE=
 			</data>
 		</dict>
 		<key>Modules/BureauSMV.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KvVTZiZsMm0gaZ+LAulsh8B639VhaGXqzBEBDKmqSEk=
+			xETttLuxZT+FKsQykEUUDIN422DOxnca7sftCMWmDos=
 			</data>
 		</dict>
 		<key>Modules/BureauSMV.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -148,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EykmX1kgXTcN+qt0Kgccbvr3zFieBYk8uwYMPRZljh4=
+			JLDJrYiewKj3DsxefBPjdNcu5cg5rt5cPHGWbHuddyo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
