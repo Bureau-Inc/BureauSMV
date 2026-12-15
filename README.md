@@ -3,7 +3,7 @@ Bureau Silent Mobile Verification SDK (OTL)
 
 ## Quick Start
 
-### Step 1 - Add Dependency
+### Step 1: Add Dependency
 
 #### Option A: Swift Package Manager
 
